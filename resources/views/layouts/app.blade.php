@@ -405,11 +405,9 @@
 </head>
 
 <body>
-    <!-- Navigation -->
     <nav class="main-nav">
         <div class="nav-container">
 <a href="/" class="nav-brand">
-    <!-- Ganti nama file sesuai ekstensi asli Anda -->
     <img src="{{ asset('images/Logo_KuroReader.png') }}" 
          alt="KuroReader Logo" 
          class="nav-logo-img">
@@ -494,7 +492,6 @@
         </div>
     </nav>
 
-    <!-- Mobile Menu -->
     <div class="mobile-menu" id="mobileMenu">
         <div class="mobile-nav-links">
             <a href="/" class="nav-link {{ request()->is('/') ? 'active' : '' }}">Home</a>
@@ -507,7 +504,7 @@
         </div>
     </div>
 
-    <!-- Flash Messages -->
+
     <div class="alerts-container">
         @if(session('success'))
             <div class="alert alert-success">

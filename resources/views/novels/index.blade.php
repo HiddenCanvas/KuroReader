@@ -4,10 +4,8 @@
 
 @section('content')
 <div class="homepage">
-    <!-- ===== HERO SECTION WITH CAROUSEL & SIDE PANEL ===== -->
     <div class="hero-wrapper">
         <div class="hero-main">
-            <!-- Main Carousel -->
             <div class="hero-carousel" id="heroCarousel">
                 @foreach($heroNovels as $index => $novel)
                 <div class="hero-slide {{ $index === 0 ? 'active' : '' }}" data-index="{{ $index }}">
@@ -25,7 +23,7 @@
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                                     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
                                 </svg>
-                                {{ number_format($novel['score'], 1) }}
+                                {{ number_format($novel['score'], decimals: 1) }}
                             </span>
                             @endif
                             
@@ -61,7 +59,6 @@
                 </div>
                 @endforeach
                 
-                <!-- Carousel Controls -->
                 <div class="carousel-controls">
                     <button class="carousel-btn prev" onclick="changeSlide(-1)">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -75,7 +72,6 @@
                     </button>
                 </div>
                 
-                <!-- Carousel Indicators -->
                 <div class="carousel-indicators">
                     @foreach($heroNovels as $index => $novel)
                     <button class="indicator {{ $index === 0 ? 'active' : '' }}" onclick="goToSlide({{ $index }})"></button>
@@ -84,9 +80,7 @@
             </div>
         </div>
         
-        <!-- Side Panel -->
         <div class="hero-sidebar">
-            <!-- Top Rated -->
             <div class="mini-card">
                 <div class="mini-card-header">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -105,7 +99,7 @@
                 @endif
             </div>
             
-            <!-- Most Favorited -->
+
             <div class="mini-card">
                 <div class="mini-card-header">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -124,7 +118,7 @@
                 @endif
             </div>
             
-            <!-- Most Active -->
+
             <div class="mini-card">
                 <div class="mini-card-header">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -147,7 +141,7 @@
             </div>
         </div>
     </div>
-    <!-- ===== WEEKLY FEATURED ===== -->
+
     @if(!empty($weeklyFeatured))
     <div class="section">
         <div class="section-header">
@@ -250,7 +244,6 @@
         @endif
     </div>
 
-    <!-- ===== NEW RELEASES ===== -->
     @if(!empty($newReleases))
     <div class="section">
         <div class="section-header">
@@ -290,7 +283,6 @@
     </div>
     @endif
 
-    <!-- ===== TRENDING / MOST READ ===== -->
     @if(!empty($trending))
     <div class="section">
         <div class="section-header">
@@ -334,7 +326,6 @@
     </div>
     @endif
 
-    <!-- ===== FOOTER ===== -->
     <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-section">
@@ -390,7 +381,7 @@
     </footer>
 </div>
 <style>
-/* ===== HOMEPAGE VARIABLES ===== */
+
 .homepage {
     max-width: 1400px;
     margin: 0 auto;
@@ -398,7 +389,6 @@
 }
 
 
-/* ===== HERO SECTION ===== */
 .hero-wrapper {
     display: grid;
     grid-template-columns: 1fr 320px;
@@ -999,7 +989,6 @@
     padding: 0 0.25rem;
 }
 
-/* ===== FOOTER ===== */
 .site-footer {
     background: var(--bg-secondary);
     border-top: 1px solid var(--border-color);
@@ -1089,7 +1078,6 @@
     font-size: 0.875rem;
     margin-top: 1rem;
 }
-/* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
     .hero-wrapper {
         grid-template-columns: 1fr;

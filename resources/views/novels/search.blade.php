@@ -523,7 +523,6 @@
     color: var(--accent-secondary);
 }
 
-/* ===== CARD ACTIONS ===== */
 .card-actions {
     display: flex;
     gap: 0.5rem;
@@ -592,7 +591,6 @@
     transform: translateY(-2px);
 }
 
-/* ===== ERROR BANNER ===== */
 .error-banner {
     background: rgba(239, 68, 68, 0.1);
     border: 1px solid rgba(239, 68, 68, 0.3);
@@ -605,7 +603,6 @@
     gap: 0.75rem;
 }
 
-/* ===== PAGINATION ===== */
 .pagination-section {
     text-align: center;
     margin-top: 3rem;
